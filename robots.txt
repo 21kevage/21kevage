@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://21kevage.com/sitemap.xml
