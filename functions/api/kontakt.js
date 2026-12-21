@@ -3,6 +3,7 @@ function escapeHtml(value){return clean(value).replaceAll('&','&amp;').replaceAl
 function isValidEmail(value){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean(value))}
 
 export async function onRequestPost({request,env}){
+  if(new URL(request.url).hostname.endsWith('.pages.dev'))return new Response('Vorschau ohne E-Mail-Versand.',{status:403});
   try{
     const formData=await request.formData();
     if(clean(formData.get('website'))){return Response.redirect(new URL('/danke.html',request.url),303)}
@@ -51,3 +52,4 @@ export async function onRequestPost({request,env}){
 }
 
 export async function onRequestGet({request}){return Response.redirect(new URL('/#kontakt',request.url),303)}
+

@@ -11,91 +11,215 @@
   <meta property="og:title" content="Webdesign für Landshut und Niederbayern | zeigdich.">
   <meta property="og:description" content="Kevin Schmidt aus Adlkofen entwickelt Webseiten für Handwerk, Dienstleister und Vereine im Raum Landshut. Mit Hosting, Domainumzug und persönlicher Betreuung.">
   <meta property="og:url" content="https://21kevage.com/">
-  <meta property="og:image" content="https://21kevage.com/webseiten-service/assets/images/hero-21kevage-mobile.webp">
-  <meta property="og:image:alt" content="Beispiel einer Webseite für ein Architekturbüro">
+  <meta property="og:image" content="https://21kevage.com/assets/werk.webp">
+  <meta property="og:image:alt" content="Handwerker beim Bearbeiten eines Stahlbauteils">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://21kevage.com/#site","name":"zeigdich.","url":"https://21kevage.com/","inLanguage":"de-DE","publisher":{"@id":"https://21kevage.com/#provider"}},{"@type":"Organization","@id":"https://21kevage.com/#provider","name":"zeigdich.","alternateName":"21 Kevage","url":"https://21kevage.com/","email":"kontakt@21kevage.com","areaServed":["Landshut","Adlkofen","Niederbayern"]},{"@type":"Service","name":"Webdesign und Betreuung","serviceType":["Webdesign und Relaunch","Mobile Optimierung","Lokale Suche (SEO)","Hosting und Pflege","Domainumzug und E-Mail","Formulare und Webanwendungen"],"provider":{"@id":"https://21kevage.com/#provider"},"areaServed":["Landshut","Adlkofen","Niederbayern"]}]}</script>
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#0b0b0d">
   <link rel="canonical" href="https://21kevage.com/">
-  <style>
-    :root{--bg:#0b0b0d;--card:rgba(255,255,255,.055);--text:#f6f6f3;--muted:#b8b8b4;--line:rgba(255,255,255,.12);--accent:#ff7a1a;--accent-soft:#ff9a4d;--max:1180px;--radius:24px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);background:radial-gradient(circle at 12% 2%,rgba(255,122,26,.18),transparent 34rem),radial-gradient(circle at 92% 22%,rgba(255,122,26,.08),transparent 28rem),var(--bg);line-height:1.6}body.intro-active{overflow:hidden}a{color:inherit;text-decoration:none}.container{width:min(calc(100% - 40px),var(--max));margin:auto}
-    .header{position:sticky;top:0;z-index:20;background:rgba(11,11,13,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{position:relative;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;font-weight:900;font-size:1.55rem;line-height:1;letter-spacing:-.055em}.brand-word{opacity:1;transition:opacity .2s ease}.brand-word.is-waiting{opacity:0}.brand-dot{color:var(--accent)}
-    .links{display:flex;align-items:center;gap:6px;color:#d1d1cc;font-size:.94rem}.links a{padding:10px 13px;border-radius:999px;transition:background .18s ease,color .18s ease}.links a:hover,.links a:focus-visible{background:rgba(255,255,255,.075);color:#fff}.menu-toggle{display:none;width:46px;height:46px;padding:0;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.045);color:#fff;cursor:pointer}.menu-toggle span{display:block;width:20px;height:2px;margin:4px auto;border-radius:999px;background:currentColor;transition:transform .25s ease,opacity .2s ease}.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-    .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:0 20px;border-radius:999px;font-weight:800;border:1px solid rgba(255,255,255,.22);transition:.18s ease}.btn:hover{transform:translateY(-2px);border-color:rgba(255,122,26,.55)}.btn-primary{color:#1b0d03;background:linear-gradient(135deg,var(--accent),#ffad67);border:0;box-shadow:0 14px 35px rgba(255,122,26,.28)}
-    .intro-screen{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#000;opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}.intro-screen.is-finished{opacity:0;visibility:hidden;pointer-events:none}.intro-word{position:fixed;left:50%;top:50%;margin:0;transform:translate(-50%,-50%);font-size:clamp(5rem,14vw,12rem);font-weight:900;line-height:.94;letter-spacing:-.07em;white-space:nowrap;color:#fff;will-change:left,top,transform,font-size,letter-spacing}.intro-word.is-moving{transition:left .9s cubic-bezier(.22,1,.36,1),top .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),font-size .9s cubic-bezier(.22,1,.36,1),letter-spacing .9s cubic-bezier(.22,1,.36,1),line-height .9s cubic-bezier(.22,1,.36,1)}.intro-letter{display:inline-block;opacity:0;transform:translateY(.18em);filter:blur(5px);transition:opacity .28s ease,transform .38s cubic-bezier(.22,1,.36,1),filter .38s ease}.intro-letter.is-visible{opacity:1;transform:translateY(0);filter:blur(0)}.intro-dot,.brand-dot{color:var(--accent)}
-    .hero{padding:26px 0 82px}.hero-stage{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);aspect-ratio:16/9;min-height:640px;overflow:hidden;border:1px solid var(--line);border-radius:34px;background:#0d0e12;box-shadow:0 34px 90px rgba(0,0,0,.55)}.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:52px 42px 48px;background:radial-gradient(circle at 0 0,rgba(255,122,26,.13),transparent 24rem),#0d0e12}.hero-media{position:relative;min-height:0;overflow:hidden;background:#08090c}.hero-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,18,.38),transparent 28%),linear-gradient(0deg,rgba(0,0,0,.18),transparent 38%);pointer-events:none}.hero-image{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--accent-soft);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;border-radius:999px;background:var(--accent)}.hero h1{max-width:620px;font-size:clamp(2.9rem,4.75vw,5.45rem);line-height:.96;letter-spacing:-.065em;margin:24px 0 28px;opacity:1;transition:opacity .45s ease,transform .45s cubic-bezier(.22,1,.36,1)}.hero h1.is-waiting{opacity:0;transform:translateY(18px)}.hero p{font-size:clamp(1.02rem,1.2vw,1.15rem);color:#d0d0cc;max-width:540px;margin:0}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}.hero .actions .btn{width:100%;padding:0 16px;white-space:nowrap;font-size:.92rem}.trust{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:24px;color:#e1e1dc;font-size:.9rem}.trust span{display:inline-flex;align-items:center}.trust span:before{content:"✓";display:grid;place-items:center;width:20px;height:20px;margin-right:8px;border-radius:50%;background:rgba(255,122,26,.18);color:var(--accent);font-size:.72rem;font-weight:900}
-    .section{padding:96px 0}.section h2{font-size:clamp(2.3rem,5vw,4.5rem);line-height:1.04;letter-spacing:-.05em;margin:0 0 20px}.intro{max-width:700px;color:var(--muted);font-size:1.1rem}.problem-section{padding-top:54px}.problem-head{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}.problem-lead{margin:0;color:var(--muted);font-size:1.12rem}.contrast-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:48px}.contrast-card{position:relative;overflow:hidden;min-height:420px;padding:34px;border:1px solid var(--line);border-radius:28px;background:var(--card)}.contrast-card.good{border-color:rgba(255,122,26,.38);background:linear-gradient(145deg,rgba(255,122,26,.12),rgba(255,255,255,.045))}.contrast-label{display:flex;align-items:center;justify-content:space-between;color:#8e8e8a;font-size:.78rem;font-weight:900;letter-spacing:.13em;text-transform:uppercase}.good .contrast-label{color:var(--accent-soft)}.contrast-number{font-size:3rem;color:rgba(255,255,255,.12);font-weight:900}.contrast-card h3{margin:70px 0 14px;font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.08;letter-spacing:-.04em}.contrast-card p{margin:0;color:var(--muted)}.contrast-list{display:grid;gap:12px;margin-top:28px}.contrast-list span{display:flex;align-items:center;gap:11px;color:#d5d5d0}.contrast-list span:before{content:"×";display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:rgba(255,255,255,.07);color:#8d8d89;font-weight:900}.good .contrast-list span:before{content:"✓";background:rgba(255,122,26,.16);color:var(--accent)}
-    .showcase{padding-top:54px}.showcase-head{max-width:820px}.image-compare{--position:90%;position:relative;margin-top:46px;overflow:hidden;border:1px solid var(--line);border-radius:30px;background:#f4f1eb;box-shadow:0 30px 80px rgba(0,0,0,.4);aspect-ratio:3/2;touch-action:pan-y;cursor:ew-resize;user-select:none}.compare-img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;display:block;pointer-events:none;background:#f4f1eb}.compare-after{z-index:0}.compare-before{z-index:1;clip-path:inset(0 calc(100% - var(--position)) 0 0)}.compare-divider{position:absolute;z-index:2;top:0;bottom:0;left:var(--position);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 18px rgba(0,0,0,.45);pointer-events:none}.compare-badge{position:absolute;z-index:4;bottom:22px;padding:9px 14px;border-radius:999px;font-size:.75rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;pointer-events:none;opacity:0;transition:opacity .2s ease}.badge-before{left:20px;background:rgba(255,255,255,.92);color:#222}.badge-after{right:20px;background:rgba(12,12,14,.9);color:#fff}.image-compare.show-before .badge-before,.image-compare.show-after .badge-after{opacity:1}.swipe-hint{position:absolute;z-index:5;left:var(--position);bottom:22px;padding:10px 14px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:rgba(10,10,12,.88);backdrop-filter:blur(14px);color:#fff;font-size:.88rem;font-weight:900;white-space:nowrap;transform:translateX(-50%);box-shadow:0 12px 38px rgba(0,0,0,.4);pointer-events:none}.sparkle{position:absolute;z-index:6;width:5px;height:5px;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.15) rotate(45deg);background:var(--accent);box-shadow:0 0 7px rgba(255,122,26,1),0 0 16px rgba(255,154,77,.95),0 0 28px rgba(255,255,255,.9);animation:sparklePop .72s ease-out forwards}@keyframes sparklePop{0%{opacity:0;transform:translate(-50%,-50%) scale(.1) rotate(45deg)}24%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(45deg)}100%{opacity:0;transform:translate(-50%,-50%) scale(.28) rotate(66deg)}}.showcase-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.benefit{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}.benefit strong{display:block;margin-bottom:6px}.benefit span{color:var(--muted);font-size:.94rem}
-    .references{padding-top:54px}.references-head{max-width:820px}.reference-trust{margin-top:20px;color:#ddd;font-weight:700}.reference-trust:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;margin-right:9px;border-radius:50%;background:rgba(255,122,26,.16);color:var(--accent);font-size:.75rem}.references-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}.reference-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:26px;background:var(--card);transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.reference-card:hover,.reference-card:focus-within{transform:translateY(-6px);border-color:rgba(255,122,26,.42);box-shadow:0 24px 60px rgba(0,0,0,.34)}.reference-preview-link{display:block}.reference-preview{position:relative;aspect-ratio:16/10;padding:14px;background:linear-gradient(145deg,#16171b,#0e0f12);border-bottom:1px solid var(--line)}.reference-browser{height:100%;overflow:hidden;border:1px solid rgba(255,255,255,.14);border-radius:16px;background:#08090c;box-shadow:0 18px 40px rgba(0,0,0,.28)}.reference-browser-bar{height:30px;display:flex;align-items:center;gap:5px;padding:0 10px;background:#17181b;border-bottom:1px solid rgba(255,255,255,.08)}.reference-browser-bar i{width:7px;height:7px;border-radius:50%;background:#777}.reference-image{display:block;width:100%;height:calc(100% - 30px);object-fit:cover;object-position:center top;transition:transform .35s cubic-bezier(.22,1,.36,1)}.reference-card:hover .reference-image,.reference-card:focus-within .reference-image{transform:scale(1.035)}.reference-content{display:flex;flex-direction:column;flex:1;padding:24px}.reference-type{color:var(--accent-soft);font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.reference-content h3{margin:10px 0 10px;font-size:1.42rem;line-height:1.12;letter-spacing:-.035em}.reference-content p{margin:0;color:var(--muted);font-size:.96rem}.reference-link{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:24px;color:#fff;font-weight:800}.reference-link span{color:var(--accent);transition:transform .18s ease}.reference-link:hover span{transform:translate(3px,-3px)}
-    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}.service-card{position:relative;display:flex;flex-direction:column;min-height:290px;padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.06),rgba(255,255,255,.035));overflow:hidden;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.service-card:first-child{border-color:rgba(255,122,26,.34);background:radial-gradient(circle at 100% 0,rgba(255,122,26,.14),transparent 15rem),linear-gradient(145deg,rgba(255,255,255,.065),rgba(255,255,255,.035))}.service-card:hover{transform:translateY(-5px);border-color:rgba(255,122,26,.4);box-shadow:0 22px 55px rgba(0,0,0,.28)}.service-top{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}.service-number{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:30px;padding:0 12px;border:1px solid rgba(255,122,26,.3);border-radius:999px;color:var(--accent-soft);background:rgba(255,122,26,.08);font-size:.75rem;font-weight:900;letter-spacing:.12em}.service-icon{display:grid;place-items:center;width:96px;height:72px;flex:0 0 96px;background:transparent;border:0;overflow:visible}.service-icon img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:scale(1.18);transform-origin:center}.service-card h3{margin:30px 0 10px;font-size:1.45rem;line-height:1.12;letter-spacing:-.035em}.service-card p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.65}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}.card{min-height:250px;padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}.card b{display:block;color:var(--accent);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:40px}.card h3{font-size:1.35rem;margin:0 0 10px}.card p{margin:0;color:var(--muted)}
-    .cta{padding:64px;border:1px solid rgba(255,122,26,.34);border-radius:32px;background:radial-gradient(circle at 90% 10%,rgba(255,122,26,.22),transparent 25rem),#121114}.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:28px}.contact-button{min-height:56px;gap:10px;padding:0 26px;font-size:1.05rem}.contact-button-icon{font-size:1.15em;line-height:1}.contact-email{color:var(--muted);font-size:.96rem}.contact-email:hover,.contact-email:focus-visible{color:#fff}.footer{padding:34px 0 48px;color:#999;border-top:1px solid var(--line)}
-    @media(max-width:1120px) and (min-width:981px){.hero-stage{grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);min-height:620px}.hero-copy{padding:44px 34px}.hero h1{font-size:clamp(2.75rem,4.7vw,4.6rem);margin:20px 0 22px}.hero p{font-size:1rem}.hero .actions{grid-template-columns:1fr}.hero .trust{margin-top:22px;gap:10px 18px}}
-    @media(max-width:980px){.hero-stage{grid-template-columns:1fr 1fr;min-height:620px;aspect-ratio:auto}.hero-copy{padding:58px 38px}.hero-media{min-height:620px}.problem-head{grid-template-columns:1fr;gap:20px}.contrast-grid,.cards,.references-grid,.service-grid{grid-template-columns:1fr 1fr}.showcase-benefits{grid-template-columns:1fr}.menu-toggle{display:block}.links{position:absolute;left:0;right:0;top:calc(100% + 10px);display:grid;gap:4px;padding:12px;border:1px solid var(--line);border-radius:20px;background:rgba(11,11,13,.98);box-shadow:0 24px 60px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s ease,transform .2s ease,visibility .2s ease}.links.is-open{opacity:1;visibility:visible;transform:translateY(0)}.links a{padding:13px 14px}.nav>.btn{margin-left:auto}}
-    @media(max-width:640px){.container{width:min(calc(100% - 24px),var(--max))}.nav{gap:10px}.brand{font-size:1.4rem}.intro-word{font-size:min(18vw,7rem)}.hero{padding:14px 0 54px}.hero-stage{display:flex;flex-direction:column;min-height:0;aspect-ratio:auto;border-radius:22px}.hero-media{order:1;min-height:0;aspect-ratio:1.18/1}.hero-media:after{background:linear-gradient(0deg,rgba(13,14,18,.2),transparent 42%)}.hero-image{height:100%;object-fit:cover;object-position:center}.hero-copy{order:2;padding:38px 24px 40px;background:#0d0e12}.hero h1{font-size:clamp(3.1rem,13.5vw,4.7rem);white-space:normal;margin:20px 0 24px}.hero p{font-size:1.04rem}.hero .actions{grid-template-columns:1fr}.hero .actions .btn{font-size:1rem}.trust{margin-top:26px}.section{padding:72px 0}.problem-section,.showcase,.references{padding-top:30px}.contrast-grid,.cards,.references-grid,.service-grid{grid-template-columns:1fr}.contrast-card{min-height:360px;padding:26px}.image-compare{--position:90%;width:100%;margin-left:0;border-radius:22px;aspect-ratio:3/2}.compare-img{object-fit:contain;object-position:center}.compare-badge{bottom:14px;padding:8px 12px;font-size:.67rem}.badge-before{left:14px}.badge-after{right:14px}.swipe-hint{bottom:14px;padding:9px 12px;font-size:.8rem}.references-grid{margin-top:32px}.reference-card{border-radius:22px}.reference-content{padding:22px}.service-grid{gap:14px;margin-top:30px}.service-card{min-height:0;padding:22px 24px 24px;border-radius:22px}.service-top{min-height:64px}.service-card h3{margin:18px 0 8px;font-size:1.34rem}.service-card p{font-size:.97rem;line-height:1.55}.service-icon{width:86px;height:62px;flex-basis:86px}.service-icon img{transform:scale(1.2)}.cta{padding:34px 24px}.contact-actions{align-items:stretch}.contact-button{width:100%;font-size:1.08rem}.contact-email{text-align:center}.nav>.btn{display:none}}
-    body:not(.intro-active) .intro-screen{display:none}
-    .intro-word.is-moving{transition-duration:.42s}
-    .intro-screen{transition-duration:.16s;cursor:pointer}
-    .intro-letter{transition-duration:.2s}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro-letter,.intro-word,.intro-screen{transition-duration:.01ms!important}.sparkle{animation:none;display:none}}
-  
-    .hero-stage{aspect-ratio:auto;grid-template-rows:auto}.hero-media{contain:size}
-    .hero h1{font-size:clamp(2.6rem,4.35vw,4rem);line-height:1.02;text-wrap:balance}
-    .hero .actions .btn{white-space:normal;text-align:center;padding:10px 8px;line-height:1.3}
-    .profile{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:clamp(24px,5vw,62px);border:1px solid rgba(255,122,26,.36);border-radius:26px;background:radial-gradient(circle at 0% 100%,rgba(255,122,26,.14),transparent 58%),#121214}
-    .profile p{margin:0 0 18px;font-size:1.08rem;color:#ddd}.profile h2{margin:22px 0 0}
-    .service-card h3,.section h2,.hero h1,.profile,.reference-card{overflow-wrap:anywhere;hyphens:auto}
-    .service-top{min-height:44px}.service-card h3{margin-top:22px}
-    .service-grid,.references-grid,.cards,.contrast-grid{grid-auto-rows:auto}
-    @media(max-width:980px){.hero-copy{padding:34px 22px}.hero h1{font-size:clamp(2rem,4.5vw,2.7rem)}.hero .actions{grid-template-columns:1fr}.profile{grid-template-columns:1fr;gap:24px}.profile h2{margin-bottom:0}}
-    @media(max-width:640px){.hero-copy{order:0;padding:30px 20px}.hero-media{width:100%;contain:none}.hero h1{font-size:clamp(2rem,10vw,3rem)}.hero .actions{gap:10px;margin-top:20px}.hero .eyebrow{font-size:.7rem}.hero .trust{margin-top:18px}.section h2{font-size:clamp(1.95rem,8vw,2.6rem)}}
-  </style>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/dm.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/serif.woff2">
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/studio.js"></script>
 </head>
-<body>
-  <div class="intro-screen" id="introScreen" aria-hidden="true"><div class="intro-word" id="introWord"><span class="intro-letter">z</span><span class="intro-letter">e</span><span class="intro-letter">i</span><span class="intro-letter">g</span><span class="intro-letter">d</span><span class="intro-letter">i</span><span class="intro-letter">c</span><span class="intro-letter">h</span><span class="intro-letter intro-dot">.</span></div></div>
-  <header class="header"><div class="container nav"><a class="brand" href="#top" aria-label="zeigdich Startseite"><span class="brand-word" id="brandWord">zeigdich<span class="brand-dot">.</span></span></a><nav class="links" id="mainNav" aria-label="Hauptnavigation"><a href="#vorher-nachher">Vorher/Nachher</a><a href="#referenzen">Referenzen</a><a href="#leistungen">Leistungen</a><a href="#ueber-mich">Über mich</a><a href="#ablauf">Ablauf</a><a href="#kontakt">Kontakt</a></nav><a class="btn btn-primary" href="#kontakt">Projekt anfragen</a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Navigation öffnen" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button></div></header>
-  <main id="top">
-    <section class="hero"><div class="container"><div class="hero-stage"><div class="hero-copy"><div class="eyebrow">Webdesign für Landshut und Niederbayern</div><h1 id="heroTitle">Gute Arbeit verdient eine gute Webseite.</h1><p>Ich bin Kevin Schmidt aus Adlkofen. Ich entwickle Webseiten für Handwerksbetriebe, Dienstleister und Vereine und betreue sie auch nach dem Start.</p><div class="actions"><a class="btn btn-primary" href="#kontakt">Kostenloses Erstgespräch</a><a class="btn" href="#leistungen">Leistungen ansehen</a></div><div class="trust"><span>Individuelles Design</span><span>Mobil optimiert</span><span>Direkter Ansprechpartner</span></div></div><picture class="hero-media"><img class="hero-image" src="webseiten-service/assets/images/hero-21kevage-mobile.webp" alt="Moderne Beispielwebseite für das fiktive Muster Architekturbüro" width="941" height="1672" fetchpriority="high"></picture></div></div></section>
-    <section class="section problem-section" id="warum"><div class="container"><div class="problem-head"><div><div class="eyebrow">Ihre Webseite entscheidet mit</div><h2>Was finden Ihre Kunden auf dem Handy?</h2></div><p class="problem-lead">Wer unterwegs einen Elektriker sucht, will schnell wissen, ob er die passende Leistung anbietet, in der Nähe arbeitet und erreichbar ist. Genau diese Fragen sollte Ihre Webseite zuerst beantworten.</p></div><div class="contrast-grid"><article class="contrast-card"><div class="contrast-label"><span>Wenn die Webseite bremst</span><span class="contrast-number">01</span></div><h3>Das Unternehmen ist besser als sein digitaler Auftritt.</h3><p>Unklare Inhalte, eine veraltete Gestaltung oder eine schlechte mobile Darstellung erzeugen Zweifel, noch bevor persönlicher Kontakt entsteht.</p><div class="contrast-list"><span>Vertrauen geht verloren</span><span>Leistungen bleiben unklar</span><span>Kontakt wird unnötig erschwert</span></div></article><article class="contrast-card good"><div class="contrast-label"><span>Wenn die Webseite überzeugt</span><span class="contrast-number">02</span></div><h3>Qualität wird auf den ersten Blick erkennbar.</h3><p>Ein klarer, schneller und hochwertiger Auftritt vermittelt Kompetenz und führt Interessenten gezielt zur passenden Leistung und Anfrage.</p><div class="contrast-list"><span>Der erste Eindruck schafft Vertrauen</span><span>Leistungen werden sofort verstanden</span><span>Interessenten finden den nächsten Schritt</span></div></article></div></div></section>
-    <section class="section showcase" id="vorher-nachher"><div class="container"><div class="showcase-head"><div class="eyebrow">Vorher und nachher</div><h2>Nicht nur schöner. Sondern überzeugender.</h2><p class="intro">Wischen Sie über den Vergleich und erleben Sie direkt, wie aus einem veralteten Auftritt eine moderne, klare Unternehmenswebseite wird.</p></div><div class="image-compare show-before" id="websiteCompare" role="slider" tabindex="0" aria-label="Vorher-Nachher-Vergleich einer Unternehmenswebseite" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><img class="compare-img compare-after" src="webseiten-service/assets/images/vorher-nachher-browser-vergleich.webp" alt="Moderne, klare Beispielwebseite nach dem Relaunch" width="1536" height="1024" loading="lazy"><img class="compare-img compare-before" src="webseiten-service/assets/images/vorher-architektur-times-new-roman.webp" alt="Veraltete und unübersichtliche Beispielwebseite" width="1536" height="1024" loading="lazy"><div class="compare-divider"></div><span class="compare-badge badge-before">Vorher</span><span class="compare-badge badge-after">Nachher</span><div class="swipe-hint">Hier ziehen</div></div><div class="showcase-benefits"><div class="benefit"><strong>Klarere Botschaft</strong><span>Besucher verstehen schneller, was Sie anbieten.</span></div><div class="benefit"><strong>Stärkeres Vertrauen</strong><span>Gestaltung und Inhalt spiegeln Ihre tatsächliche Qualität wider.</span></div><div class="benefit"><strong>Einfacherer Kontakt</strong><span>Der nächste sinnvolle Schritt ist sofort erkennbar.</span></div></div></div></section>
-    <section class="section references" id="referenzen"><div class="container"><div class="references-head"><div class="eyebrow">Ausgewählte Projekte</div><h2>Drei Projekte aus der Praxis.</h2><p class="intro">Vom ersten Anruf bis zum nächsten Vereinstraining hat jede dieser Seiten eine andere Aufgabe. Schauen Sie sich die Ergebnisse direkt an.</p></div><div class="references-grid"><article class="reference-card"><a class="reference-preview-link" href="https://elektro-froemmelt.de" target="_blank" rel="noopener noreferrer" aria-label="Webseite von Elektro Frömmelt in neuem Tab ansehen"><div class="reference-preview"><div class="reference-browser"><div class="reference-browser-bar"><i></i><i></i><i></i></div><img class="reference-image" src="webseiten-service/assets/images/referenz-elektro-froemmelt.webp" alt="Vorschau der Webseite von Elektro Frömmelt" loading="lazy"></div></div></a><div class="reference-content"><span class="reference-type">Handwerk</span><h3>Elektro Frömmelt</h3><p>Beim Elektrobetrieb in Kamenz stehen Photovoltaik, Elektroinstallation und Smart Home im Mittelpunkt. Schon auf der Startseite können Kunden anrufen oder eine Anfrage senden.</p><a class="reference-link" href="https://elektro-froemmelt.de" target="_blank" rel="noopener noreferrer">Webseite ansehen <span aria-hidden="true">↗</span></a></div></article><article class="reference-card"><a class="reference-preview-link" href="https://manuelheyne.de" target="_blank" rel="noopener noreferrer" aria-label="Webseite von Manuel Heyne in neuem Tab ansehen"><div class="reference-preview"><div class="reference-browser"><div class="reference-browser-bar"><i></i><i></i><i></i></div><img class="reference-image" src="webseiten-service/assets/images/referenz-manuel-heyne-architektur.webp" alt="Vorschau der Webseite von Manuel Heyne Architektur" loading="lazy"></div></div></a><div class="reference-content"><span class="reference-type">Architektur</span><h3>Manuel Heyne</h3><p>Bauherren sehen, welche Leistungen Manuel Heyne bei Neubau und Sanierung anbietet. Der Projektablauf zeigt, wie die Zusammenarbeit beginnt.</p><a class="reference-link" href="https://manuelheyne.de" target="_blank" rel="noopener noreferrer">Webseite ansehen <span aria-hidden="true">↗</span></a></div></article><article class="reference-card"><a class="reference-preview-link" href="https://www.xn--grn-wei-niederstriegis-w1b40e.de/" target="_blank" rel="noopener noreferrer" aria-label="Webseite von Grün-Weiß Niederstriegis in neuem Tab ansehen"><div class="reference-preview"><div class="reference-browser"><div class="reference-browser-bar"><i></i><i></i><i></i></div><img class="reference-image" src="webseiten-service/assets/images/referenz-gruen-weiss-niederstriegis.webp" alt="Vorschau der Webseite von Grün-Weiß Niederstriegis" loading="lazy"></div></div></a><div class="reference-content"><span class="reference-type">Verein</span><h3>Grün-Weiß Niederstriegis</h3><p>Vom Fußball bis zum Steeldart hat jede Abteilung ihren eigenen Bereich. Veranstaltungen und die Anfahrt erreichen Interessierte direkt über das Menü.</p><a class="reference-link" href="https://www.xn--grn-wei-niederstriegis-w1b40e.de/" target="_blank" rel="noopener noreferrer">Webseite ansehen <span aria-hidden="true">↗</span></a></div></article></div></div></section>
-    <section class="section" id="leistungen"><div class="container"><div class="eyebrow">Meine Leistungen</div><h2>Von der ersten Skizze bis zur laufenden Pflege.</h2><div class="service-grid"><article class="service-card"><div class="service-top"><span class="service-number">01</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h26v24H3z M3 10h26 M8 7h1 M12 7h1 M8 15h7v8H8z M19 16h5 M19 21h5"/></svg></div><h3>Webdesign und Relaunch</h3><p>Ich gestalte Ihre Webseite neu oder überarbeite den bestehenden Auftritt. Texte, Bilder und Navigation richte ich an den Fragen Ihrer Kunden aus.</p></article><article class="service-card"><div class="service-top"><span class="service-number">02</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M11 2h10q3 0 3 3v22q0 3-3 3H11q-3 0-3-3V5q0-3 3-3 M14 6h4 M15 26h2"/></svg></div><h3>Mobile Optimierung</h3><p>Ich optimiere Bilder und Ladezeiten und teste die Bedienung auf kleinen Bildschirmen. So können Kunden direkt vom Handy anrufen oder schreiben.</p></article><article class="service-card"><div class="service-top"><span class="service-number">03</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M26 13c0 7-10 16-10 16S6 20 6 13a10 10 0 1 1 20 0 M20 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg></div><h3>Lokale Suchmaschinenoptimierung</h3><p>Ich mache auf Ihrer Seite deutlich, welche Leistungen Sie an welchen Orten anbieten. Dazu passe ich Seitentitel, Texte und technische Angaben für Suchmaschinen an.</p></article><article class="service-card"><div class="service-top"><span class="service-number">04</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 4h26v10H3z M3 18h26v10H3z M8 9h1 M8 23h1 M17 9h7 M17 23h7"/></svg></div><h3>Hosting und Pflege</h3><p>Ich kümmere mich um den Betrieb Ihrer Webseite. Auf Wunsch aktualisiere ich auch Öffnungszeiten, Fotos, Stellenangebote und Leistungen.</p></article><article class="service-card"><div class="service-top"><span class="service-number">05</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 8h26v18H3z M3 9l13 10L29 9 M4 25l9-8 M28 25l-9-8"/></svg></div><h3>Domainumzug und E-Mail</h3><p>Sie möchten den Anbieter wechseln und Ihre Adresse behalten? Ich plane den Umzug, richte die Domain ein und prüfe mit Ihnen, ob Ihre E-Mails ankommen.</p></article><article class="service-card"><div class="service-top"><span class="service-number">06</span><svg width="40" height="40" viewBox="0 0 32 32" fill="none" stroke="var(--accent-soft)" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 3h18v26H7z M12 10h8 M12 15h8 M12 21l3 3 6-6"/></svg></div><h3>Formulare und Webanwendungen</h3><p>Ob Angebotsanfrage mit Projektdetails oder digitaler Arbeitsbericht für die Baustelle, ich entwickle Lösungen für Ihre täglichen Abläufe.</p></article></div></div></section>
-    <section class="section" id="ueber-mich"><div class="container profile"><div><div class="eyebrow">Ihr Ansprechpartner in Adlkofen</div><h2>Hallo, ich bin Kevin<span class="brand-dot">.</span></h2></div><div><p>Ich bin Kevin Schmidt aus der Region Landshut. Bei zeigdich. sprechen Sie direkt mit mir, vom ersten Entwurf bis zur Änderung nach dem Start.</p><p>Bevor ich gestalte, möchte ich wissen, welche Fragen Ihre Kunden am Telefon stellen. Die Antworten darauf gehören für mich ganz nach vorn auf Ihre Webseite.</p><a class="reference-link" href="#kontakt">Mit mir sprechen ↗</a></div></div></section>
-    <section class="section" id="ablauf"><div class="container"><div class="eyebrow">Einfacher Projektablauf</div><h2>Von der Idee bis zur fertigen Webseite.</h2><div class="cards"><article class="card"><b>Schritt 1</b><h3>Kennenlernen</h3><p>Wir besprechen, wen Sie erreichen möchten und was die Webseite dafür leisten soll.</p></article><article class="card"><b>Schritt 2</b><h3>Konzept und Umsetzung</h3><p>Ich entwerfe die Seite und zeige Ihnen eine Vorschau. Gemeinsam gehen wir die Inhalte durch.</p></article><article class="card"><b>Schritt 3</b><h3>Veröffentlichung</h3><p>Nach Ihrer Freigabe geht die Webseite online und kann laufend erweitert werden.</p></article></div></div></section>
-    <section class="section" id="kontakt"><div class="container cta"><div class="eyebrow">Unverbindlich anfragen</div><h2>Bereit für eine Webseite, die zu Ihrem Unternehmen passt?</h2><p class="intro">Was möchten Sie mit Ihrer Webseite erreichen? Schreiben Sie mir kurz, was Sie vorhaben. Ich melde mich persönlich bei Ihnen.</p><div class="contact-actions"><a class="btn btn-primary contact-button" href="mailto:kontakt@21kevage.com"><span class="contact-button-icon" aria-hidden="true">✉</span><span>Kontakt aufnehmen</span></a><a class="contact-email" href="mailto:kontakt@21kevage.com">kontakt@21kevage.com</a></div></div></section>
-  </main>
-  <footer class="footer"><div class="container">© 2026 zeigdich. · Kevin Schmidt | 21 Kevage</div></footer>
-  <script>
-    (function(){
-      const screen=document.getElementById('introScreen'), word=document.getElementById('introWord');
-      const brand=document.getElementById('brandWord'), title=document.getElementById('heroTitle');
-      if(!screen||!word||!brand||!title||location.hash||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-      if(document.referrer.startsWith(location.origin+'/') ||
-         performance.getEntriesByType('navigation')[0]?.type!=='navigate')return;
-      const finish=()=>{
-        document.body.classList.remove('intro-active');
-        brand.classList.remove('is-waiting');
-        title.classList.remove('is-waiting');
-        document.removeEventListener('keydown',finish);
-        screen.removeEventListener('pointerdown',finish);
-      };
-      setTimeout(finish,1350);
-      screen.addEventListener('pointerdown',finish);
-      document.addEventListener('keydown',finish);
-      document.body.classList.add('intro-active');
-      brand.classList.add('is-waiting');
-      title.classList.add('is-waiting');
-      [...word.children].forEach((letter,i)=>setTimeout(()=>letter.classList.add('is-visible'),i*42));
-      setTimeout(()=>{
-        if(!document.body.classList.contains('intro-active'))return;
-        const target=brand.getBoundingClientRect(),style=getComputedStyle(brand);
-        word.classList.add('is-moving');
-        Object.assign(word.style,{left:target.left+'px',top:target.top+'px',transform:'translate(0,0)',fontSize:style.fontSize,letterSpacing:style.letterSpacing,lineHeight:style.lineHeight});
-      },620);
-      setTimeout(()=>screen.classList.add('is-finished'),1050);
-    })();
-    (function(){const toggle=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');if(!toggle||!nav)return;const closeMenu=()=>{toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','Navigation öffnen');nav.classList.remove('is-open')};toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));toggle.setAttribute('aria-label',open?'Navigation öffnen':'Navigation schließen');nav.classList.toggle('is-open',!open)});nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('click',e=>{if(!e.target.closest('.nav'))closeMenu()});window.addEventListener('resize',()=>{if(window.innerWidth>980)closeMenu()})})();
-    (function(){const el=document.getElementById('websiteCompare');if(!el)return;let dragging=false,sparkleReady=true;const sparklePositions=[[18,24],[34,58],[52,31],[67,68],[79,22],[88,49],[58,82],[27,78]],sparkle=()=>{sparklePositions.forEach(([x,y],i)=>{const star=document.createElement('span');star.className='sparkle';star.style.left=x+'%';star.style.top=y+'%';star.style.animationDelay=(i*55)+'ms';star.style.width=star.style.height=(i%3===0?7:4)+'px';if(i%2===1){star.style.background='#ff9a4d';star.style.boxShadow='0 0 6px rgba(255,154,77,1),0 0 15px rgba(255,122,26,.95),0 0 26px rgba(255,255,255,.85)'}el.appendChild(star);setTimeout(()=>star.remove(),1250)})},updateState=value=>{el.classList.toggle('show-before',value>50);el.classList.toggle('show-after',value<=50);if(value<=15&&sparkleReady){sparkleReady=false;sparkle()}if(value>=35)sparkleReady=true},applyValue=value=>{value=Math.max(0,Math.min(100,value));el.style.setProperty('--position',value+'%');el.setAttribute('aria-valuenow',Math.round(value));updateState(value)},setPosition=clientX=>{const r=el.getBoundingClientRect();applyValue(((clientX-r.left)/r.width)*100)};updateState(90);el.addEventListener('pointerdown',e=>{dragging=true;el.setPointerCapture(e.pointerId);setPosition(e.clientX)});el.addEventListener('pointermove',e=>{if(dragging)setPosition(e.clientX)});el.addEventListener('pointerup',()=>dragging=false);el.addEventListener('pointercancel',()=>dragging=false);el.addEventListener('keydown',e=>{let value=parseFloat(getComputedStyle(el).getPropertyValue('--position'))||90;if(e.key==='ArrowRight'||e.key==='ArrowUp')value+=5;else if(e.key==='ArrowLeft'||e.key==='ArrowDown')value-=5;else if(e.key==='Home')value=0;else if(e.key==='End')value=100;else return;e.preventDefault();applyValue(value)})})();
-  </script>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M11 18h2"/></symbol><symbol id="i-desktop" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v10H2V6q0-2 2-2M12 16v4m-5 0h10"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol><symbol id="i-move" viewBox="0 0 24 24"><path d="M9 8l-4 4 4 4m6-8 4 4-4 4"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/></symbol><symbol id="i-tick" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></symbol></svg>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header id="kopf">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="zeigdich. Startseite">zeigdich<span>.</span></a>
+    <nav id="nav" aria-label="Hauptmenü">
+      <a href="#referenzen">Projekte</a><a href="#leistungen">Leistungen</a><a href="#ueber-mich">Über mich</a><a href="#ablauf">Ablauf</a>
+    </nav>
+    <a href="#kontakt" class="pill top-cta">Kontakt <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+    <button id="menu" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+<main id="inhalt">
+  <section class="hero" aria-label="Webdesign für Ihre Branche" aria-roledescription="Karussell">
+    <div class="scenes" aria-hidden="true">
+      <img class="scene active" src="/assets/werk.webp" fetchpriority="high" alt="">
+      <img class="scene" src="/assets/haus.webp" fetchpriority="low" alt="">
+      <img class="scene" src="/assets/sport.webp" fetchpriority="low" alt="">
+      <canvas id="sparks"></canvas>
+    </div>
+    <div class="wrap hero-inner">
+      <div class="story">
+        <p class="kicker">Webdesign im Raum Landshut</p>
+        <h1><span id="headline">Gute Arbeit.</span><br>Stark <em>gezeigt.</em></h1>
+        <p class="lead" id="lead">Ich bin Kevin Schmidt. Ich entwickle Websites für Betriebe und Vereine, die zeigen wollen, was sie können.</p>
+        <div class="actions">
+          <a class="pill primary" href="#kontakt" data-plan>Projekt starten <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          <a class="textlink" href="#referenzen">Projekte ansehen <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+        </div>
+      </div>
+      <div class="scene-controls js-only">
+        <div class="film" role="group" aria-label="Branche auswählen">
+          <button aria-pressed="true" aria-label="Handwerk" title="Handwerk"><img src="/assets/werk.webp" alt=""></button>
+          <button aria-pressed="false" aria-label="Architektur" title="Architektur"><img src="/assets/haus.webp" alt=""></button>
+          <button aria-pressed="false" aria-label="Vereine" title="Vereine"><img src="/assets/sport.webp" alt=""></button>
+        </div>
+        <div class="slide-info" aria-live="polite" aria-atomic="true"><span id="sector">Handwerk</span><div class="track"><b id="num">01</b><i></i>03</div></div>
+        <div class="arrows">
+          <button class="circle" aria-label="Vorherige Branche" data-shift="-1"><svg class="icon" aria-hidden="true"><use href="#i-back"/></svg></button>
+          <button class="circle" aria-label="Nächste Branche" data-shift="1"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="light block" id="referenzen">
+    <div class="wrap">
+      <div class="section-top">
+        <div><p class="kicker">Ausgewählte Projekte</p><h2>Ein Blick in die <em>Praxis.</em></h2></div>
+        <a class="textlink compare-open" href="#vorher-nachher" data-compare><svg class="icon" aria-hidden="true"><use href="#i-split"/></svg> Vorher &amp; nachher</a>
+      </div>
+      <div class="portfolio">
+        <div class="work-list" aria-label="Projektauswahl">
+          <article class="case">
+            <h3><button aria-controls="desc0" aria-expanded="true"><span class="case-no">01</span><span>Elektro Frömmelt</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3>
+            <div class="desc" id="desc0"><p>Was bietet der Betrieb an und wie erreiche ich ihn? Auf dem Handy führen zwei große Tasten direkt zur Anfrage oder zum Anruf.</p><a class="textlink" href="https://elektro-froemmelt.de/" target="_blank" rel="noopener noreferrer">Website öffnen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+          </article>
+<article class="case">
+            <h3><button aria-controls="desc1" aria-expanded="false"><span class="case-no">02</span><span>Manuel Heyne</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3>
+            <div class="desc" id="desc1"><p>Das Haus steht im Mittelpunkt. Wer bauen oder sanieren möchte, findet von hier aus die Leistungen und den Weg vom ersten Entwurf bis zum Bauantrag.</p><a class="textlink" href="https://manuelheyne.de/" target="_blank" rel="noopener noreferrer">Website öffnen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+          </article>
+<article class="case">
+            <h3><button aria-controls="desc2" aria-expanded="false"><span class="case-no">03</span><span>Grün-Weiß Niederstriegis</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button></h3>
+            <div class="desc" id="desc2"><p>Wo kann ich mitmachen? Über das Menü gelangen Besucher direkt zur passenden Sportart, zu Veranstaltungen und zur Anfahrt.</p><a class="textlink" href="https://www.xn--grn-wei-niederstriegis-w1b40e.de/" target="_blank" rel="noopener noreferrer">Website öffnen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+          </article>
+        </div>
+        <div class="display" data-index="0">
+          <div class="devices js-only">
+            <div class="switch" role="group" aria-label="Bildschirmformat">
+              <button aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-desktop"/></svg> Desktop</button>
+              <button aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> Handy</button>
+            </div>
+            <button class="circle" id="zoom" aria-label="Projektbild vergrößern"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+          </div>
+          <div class="screens"><img id="shot" src="/assets/project0.webp" alt="Elektro Frömmelt in der Desktopansicht" width="1360" height="910" loading="lazy"></div>
+        </div>
+      </div>
+      <aside id="vorher-nachher">
+        <p class="kicker">Interaktiver Vergleich</p>
+        <h2>Eine Seite, <em>zwei Entwürfe.</em></h2>
+        <p class="muted">Verschieben Sie die Trennlinie im fiktiven Beispiel für ein Architekturbüro. Wie schnell finden Sie den Weg zur Kontaktaufnahme?</p>
+        <div class="compare">
+          <img width="1536" height="1024" loading="lazy" src="/webseiten-service/assets/images/vorher-nachher-browser-vergleich.webp" alt="Neuer Entwurf mit großem Architekturfoto und direkter Kontaktmöglichkeit">
+          <img class="before" width="1536" height="1024" loading="lazy" src="/webseiten-service/assets/images/vorher-architektur-times-new-roman.webp" alt="Alter Entwurf mit kleinem Bild und vielen Textspalten">
+          <span class="line"><i><svg class="icon" aria-hidden="true"><use href="#i-move"/></svg></i></span>
+          <input type="range" min="0" max="100" step="1" value="44" aria-label="Anteil des alten Layouts in Prozent">
+        </div>
+        <div class="compare-controls"><button data-value="100">Vorher</button><button data-value="50">Vergleichen</button><button data-value="0">Nachher</button></div>
+      </aside>
+    </div>
+  </section>
+  <section class="block" id="leistungen">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Leistungen</p>
+        <h2>Was soll Ihre<br>Website <em>können?</em></h2>
+        <p class="muted">Vom ersten Entwurf bis zur Pflege Ihrer Website haben Sie einen Ansprechpartner. Stellen Sie hier zusammen, was Sie brauchen.</p>
+        <a class="pill primary" href="#kontakt" data-plan>Projekt planen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+      <div class="services">
+        <details name="services" open>
+          <summary><span class="case-no">01</span>Webdesign & Relaunch <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Ich entwerfe Ihre Website von Grund auf oder überarbeite den bestehenden Auftritt. Die wichtigsten Fragen Ihrer Kunden bestimmen den Aufbau. Sie sehen vorab, wie Texte, Fotos und Kontaktwege zusammenspielen.</p><a class="textlink" data-plan data-service="0" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+        <details name="services">
+          <summary><span class="case-no">02</span>Mobile Optimierung <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Ich teste die Seite auf schmalen und großen Bildschirmen, optimiere die Bildgrößen und verkürze Wege. Wer unterwegs anrufen möchte, soll dafür nur einmal tippen.</p><a class="textlink" data-plan data-service="1" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+        <details name="services">
+          <summary><span class="case-no">03</span>Lokale Suche (SEO) <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Ich arbeite heraus, welche Leistungen Sie an welchen Orten anbieten. Dazu passe ich Seitentitel, Inhalte und technische Angaben für die regionale Suche an.</p><a class="textlink" data-plan data-service="2" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+        <details name="services">
+          <summary><span class="case-no">04</span>Hosting & Pflege <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Ich kümmere mich um den technischen Betrieb. Auch neue Öffnungszeiten, weitere Projekte und aktuelle Stellenangebote kann ich für Sie einpflegen.</p><a class="textlink" data-plan data-service="3" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+        <details name="services">
+          <summary><span class="case-no">05</span>Domainumzug & E-Mail <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Ich prüfe, welche Domains und Postfächer Sie heute nutzen, plane mit Ihnen den Anbieterwechsel und teste danach Website und E-Mail-Zustellung.</p><a class="textlink" data-plan data-service="4" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+        <details name="services">
+          <summary><span class="case-no">06</span>Formulare & Webanwendungen <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><p>Welche Angaben fehlen Ihnen bei Kundenanfragen oft? Ich baue Formulare, die genau danach fragen, oder eine Anwendung für den Arbeitsalltag, etwa für digitale Regieberichte.</p><a class="textlink" data-plan data-service="5" href="#kontakt">Dazu anfragen <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="light block">
+    <div class="wrap about">
+      <figure><img alt="Entwurf einer Website auf einem Skizzenblock neben einem Laptop" width="1122" height="1402" loading="lazy" src="/assets/studio.webp"></figure>
+      <div class="aside">
+        <section id="ueber-mich">
+          <p class="kicker">Über mich</p>
+          <h2>Hallo, ich bin <em>Kevin.</em></h2>
+          <p>Ich bin Kevin Schmidt aus Adlkofen bei Landshut. Im ersten Gespräch frage ich Sie gern, was Ihre Kunden am Telefon immer wieder wissen möchten.</p>
+          <p>Die Antworten darauf gehören für mich nach vorn auf Ihre Website. Wie wir dorthin kommen, sehen Sie hier.</p>
+        </section>
+        <section id="ablauf">
+          <h3>So läuft Ihr Projekt ab</h3>
+          <ol>
+            <li><button aria-controls="step0" aria-expanded="true"><span>01</span>Kennenlernen</button><p id="step0">Im kostenlosen Erstgespräch klären wir, wen Sie erreichen wollen und was Ihre Besucher als Erstes tun sollen. Danach lege ich den Umfang mit Ihnen fest.</p></li>
+            <li><button aria-controls="step1" aria-expanded="false"><span>02</span>Entwurf</button><p id="step1">Sie bekommen eine anklickbare Vorschau. Wir schauen uns die Seite gemeinsam am Handy und am Rechner an und passen Texte, Bilder und Funktionen an.</p></li>
+            <li><button aria-controls="step2" aria-expanded="false"><span>03</span>Start</button><p id="step2">Ich prüfe Links und Formulare und schalte die Seite nach Ihrer Freigabe online. Auch für spätere Änderungen erreichen Sie mich direkt.</p></li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </div>
+  <section id="kontakt" class="block">
+    <div class="wrap split">
+      <div>
+        <p class="kicker">Kontakt</p>
+        <h2>Ihre Idee.<br>Unser <em>Gespräch.</em></h2>
+        <p class="muted">Ein paar Sätze genügen. Ich melde mich persönlich bei Ihnen und wir vereinbaren ein kostenloses Erstgespräch.</p>
+        <a class="textlink mail" href="mailto:kontakt@21kevage.com">kontakt@21kevage.com <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+      <form method="post" action="/api/kontakt" id="request">
+        <div class="pair">
+          <label>Ihr Name *<input name="name" autocomplete="name" required maxlength="120"></label>
+          <label>E-Mail *<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+          <label>Unternehmen<input name="unternehmen" autocomplete="organization" maxlength="160"></label>
+          <label>Telefon<input name="telefon" type="tel" autocomplete="tel" maxlength="80"></label>
+        </div>
+        <label>Worum geht es? *<textarea rows="4" name="nachricht" required maxlength="4000" placeholder="Ich möchte …"></textarea></label>
+        <label hidden aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="agree"><input type="checkbox" name="datenschutz" value="akzeptiert" required><span>Ich habe die <a target="_blank" rel="noopener" href="/datenschutz">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage zu. *</span></label>
+        <button type="submit" class="pill primary">Anfrage senden <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></button>
+        <p id="notice" role="status">* Pflichtfelder</p>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot">
+  <a class="brand" href="#top">zeigdich<span>.</span></a>
+  <span>© 2026 Kevin Schmidt · 21 Kevage</span>
+  <a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a>
+  <a class="circle" href="#top" aria-label="Nach oben"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+</div></footer>
+<dialog id="gallery" aria-label="Projektbild"><button class="circle close" aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button><img alt=""></dialog>
+<dialog id="comparison" aria-label="Vorher und nachher"><button class="circle close" aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></dialog>
+<dialog id="planner" aria-label="Projekt planen">
+  <button class="circle close" aria-label="Schließen"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <p class="kicker">Projektplaner</p>
+  <div id="brief">
+    <h2 tabindex="-1">Was haben Sie <em>vor?</em></h2>
+    <p>Wählen Sie, was zu Ihrem Projekt passt. Mehrere Antworten sind möglich.</p>
+    <div class="choices"><button aria-pressed="false" data-option="0"><span>Webdesign & Relaunch</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button aria-pressed="false" data-option="1"><span>Mobile Optimierung</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button aria-pressed="false" data-option="2"><span>Lokale Suche (SEO)</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button aria-pressed="false" data-option="3"><span>Hosting & Pflege</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button aria-pressed="false" data-option="4"><span>Domainumzug & E-Mail</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button aria-pressed="false" data-option="5"><span>Formulare & Webanwendungen</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+    <button id="propose" class="pill primary" disabled>Vorschlag ansehen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="textlink" id="unsure">Erst mal beraten lassen</button>
+  </div>
+  <div id="proposal" hidden>
+    <h2 tabindex="-1">Ihr <em>Projekt.</em></h2>
+    <p id="proposal-copy"></p><ul id="roadmap"></ul>
+    <label>Ihr Anfrageentwurf<textarea maxlength="3000" rows="5" id="draft"></textarea></label>
+    <p id="append-hint">Sie können den Entwurf vor dem Versand im Kontaktformular ergänzen.</p>
+    <button id="transfer" class="pill primary">Ins Kontaktformular <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="textlink" id="revise">Auswahl ändern</button>
+  </div>
+</dialog>
 </body>
 </html>

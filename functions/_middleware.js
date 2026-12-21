@@ -1,20 +1,17 @@
-class HeadInjector{element(el){el.append(`<style>
-.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}.field{display:grid;gap:7px}.field-full{grid-column:1/-1}.field label{font-weight:700;font-size:.92rem}.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.055);color:#fff;padding:14px 15px;font:inherit;outline:none}.field textarea{min-height:150px;resize:vertical}.field input:focus,.field textarea:focus{border-color:rgba(255,122,26,.75);box-shadow:0 0 0 3px rgba(255,122,26,.12)}.checkbox{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.9rem}.checkbox input{margin-top:5px}.checkbox a{text-decoration:underline}.honeypot{position:absolute!important;left:-9999px!important}.submit{grid-column:1/-1;border:0;cursor:pointer}.form-note{grid-column:1/-1;color:var(--muted);font-size:.85rem;margin:0}.footer-inner{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer-links{display:flex;gap:20px;flex-wrap:wrap}.footer-links a:hover{color:#fff}@media(max-width:640px){.contact-form{grid-template-columns:1fr}.field-full,.checkbox,.submit,.form-note{grid-column:auto}}
-</style>`,{html:true})}}
-class ContactInjector{element(el){el.setInnerContent(`<div class="eyebrow">Unverbindlich anfragen</div><h2>Bereit für eine Webseite, die zu Ihrem Unternehmen passt?</h2><p class="intro">Was möchten Sie mit Ihrer Webseite erreichen? Schreiben Sie mir kurz, was Sie vorhaben. Ich melde mich persönlich bei Ihnen.</p><form class="contact-form" action="/api/kontakt" method="post"><div class="field"><label for="name">Name *</label><input id="name" name="name" type="text" autocomplete="name" maxlength="120" required></div><div class="field"><label for="unternehmen">Unternehmen</label><input id="unternehmen" name="unternehmen" type="text" autocomplete="organization" maxlength="160"></div><div class="field"><label for="email">E-Mail *</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" required></div><div class="field"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="80"></div><div class="field field-full"><label for="nachricht">Worum geht es? *</label><textarea id="nachricht" name="nachricht" maxlength="4000" required></textarea></div><div class="honeypot" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div><label class="checkbox"><input type="checkbox" name="datenschutz" value="akzeptiert" required><span>Ich habe die <a href="/datenschutz" target="_blank" rel="noopener">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage zu.</span></label><button class="btn btn-primary submit" type="submit">Anfrage senden</button><p class="form-note">Pflichtfelder sind mit * gekennzeichnet.</p></form>`,{html:true})}}
-class FooterInjector{element(el){el.setInnerContent(`<div class="footer-inner"><span>© 2026 zeigdich. · Kevin Schmidt | 21 Kevage</span><nav class="footer-links" aria-label="Rechtliche Navigation"><a href="/impressum">Impressum</a><a href="/datenschutz">Datenschutz</a><a href="#kontakt">Kontakt</a></nav></div>`,{html:true})}}
-async function render(context){const response=await context.next();const type=response.headers.get('content-type')||'';if(!type.includes('text/html')||new URL(context.request.url).pathname!=='/')return response;return new HTMLRewriter().on('head',new HeadInjector()).on('#kontakt .container',new ContactInjector()).on('footer .container',new FooterInjector()).transform(response)}
+// Contact form and footer now live in the markup, including for non-JavaScript clients.
 export async function onRequest(context) {
-  const response = await render(context);
+  const response = await context.next();
   const url = new URL(context.request.url);
-  if (!['21kevage.com','www.21kevage.com'].includes(url.hostname) ||
+  if ((!['21kevage.com','www.21kevage.com'].includes(url.hostname) && !url.hostname.endsWith('.21kevage.pages.dev')) ||
       !['/','/impressum','/datenschutz','/danke'].includes(url.pathname) ||
       !response.headers.get('content-type')?.includes('text/html')) return response;
   const result = new Response(response.body, response);
-  result.headers.set('Strict-Transport-Security', 'max-age=86400');
+  if(url.hostname.endsWith('.pages.dev')) result.headers.set('X-Robots-Tag','noindex, nofollow');
+  else result.headers.set('Strict-Transport-Security', 'max-age=86400');
   result.headers.set('Content-Security-Policy', "base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; upgrade-insecure-requests");
   result.headers.set('X-Frame-Options', 'DENY');
   result.headers.set('X-Content-Type-Options', 'nosniff');
   result.headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
   return result;
 }
+
