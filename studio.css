@@ -36,18 +36,18 @@ nav a:hover,nav a.active,.foot a:hover:not(.brand){color:#ff9157}
 .primary{color:#120e0b;background:var(--orange)}
 .primary:hover:enabled,a.primary:hover{background:#ff8a4c;transform:translateY(-2px)}
 .pill:hover .icon,.textlink:hover .icon{transform:translate(2px,-2px)}
-.top-cta{min-height:46px;padding:0 21px;font-size:15px;gap:15px;border:1px solid #ffffff85;background:#ffffff0b;backdrop-filter:blur(14px)}
+.top-cta{min-height:46px;padding:0 21px;font-size:15px;gap:15px;border:1px solid #ffffff85;background:#13120f69;backdrop-filter:blur(14px)}
 .top-cta:hover,.circle:hover{color:#101010;background:white;border-color:white}
 .textlink{min-height:44px}
 .textlink:hover{color:var(--orange)}
-.circle{background:rgb(20 20 19/.2);color:white;border:1px solid #ffffff73;backdrop-filter:blur(12px);width:50px;height:50px;border-radius:50%;font-size:17px}
+.circle{background:rgb(20 20 19/.5);color:white;border:1px solid #ffffff73;backdrop-filter:blur(12px);width:50px;height:50px;border-radius:50%;font-size:17px}
 .hero{isolation:isolate;position:relative;background:#090907;color:#fff;overflow:hidden;touch-action:pan-y pinch-zoom}
 .hero-inner{min-height:clamp(700px,100svh,1120px);display:flex;flex-direction:column;padding-top:calc(var(--head) + 32px);padding-bottom:clamp(32px,5.4svh,68px)}
-.scenes,.scenes:after,.scene,#sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.scenes,.scenes:after,.scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .scenes{z-index:-1}
-.scenes:after{content:"";background:linear-gradient(to bottom,#0706049c,transparent 23%,transparent 66%,#07070661 85%,#090907ee),linear-gradient(90deg,rgba(8,8,7,.54),rgba(8,8,7,.28) 37%,transparent 69%)}
-.scene{object-fit:cover;object-position:72% 45%;opacity:0;transform:scale(1.055);transition:opacity .65s ease,transform 1.15s cubic-bezier(.15,.55,.3,1)}
-.scene.active{opacity:1;transform:none}
+.scenes:after{content:"";background:linear-gradient(180deg,#0c0e0ebf,transparent 18%,transparent 73%,#080906a6 100%),linear-gradient(90deg,rgba(10,12,10,.78),rgba(10,12,10,.62) 34%,transparent 66%)}
+.scene{object-fit:cover;object-position:72% 21%;opacity:0;transition:opacity .55s ease}
+.scene.active{opacity:1}
 .story{position:relative;margin-block:auto;align-self:start;padding:24px 0 66px}
 .kicker{display:flex;align-items:center;gap:14px;font-size:12px;line-height:1.45;letter-spacing:.155em;text-transform:uppercase;font-weight:650;margin-bottom:26px}
 .kicker:before{content:"";width:32px;height:2px;flex:none;background:var(--orange)}
@@ -186,14 +186,16 @@ dialog #vorher-nachher{margin:0}
   .about figure{align-self:stretch}.about figure img{height:100%}
   h2{font-size:clamp(46px,5.5vw,62px)}
   .lead{max-width:23em}
-  .scene{object-position:70% 50%}
+  .scene{object-position:72% 40%}
   .story{padding-bottom:54px}
-  .scenes:after{background:linear-gradient(180deg,#05040294,transparent 30%,transparent 65%,#080805ed),linear-gradient(90deg,#090908ad 10%,#08070550 55%,transparent)}
+  .scenes:after{background:linear-gradient(180deg,#080807ae,transparent 22%,transparent 69%,#080805b5),linear-gradient(90deg,#090908ce 10%,#08070593 46%,transparent 71%)}
 }
 @media(min-width:761px) and (max-width:980px){
   .story{padding-top:76px}.hero-inner{min-height:clamp(740px,96svh,940px)}
   .lead{max-width:20em}h1{font-size:8.6vw}.actions{gap:20px}.actions .pill{padding:0 20px;gap:12px}
-  .hero .scene{object-position:76% 50%}
+  .hero .scene{object-position:71% 50%}
+  .hero .scene:nth-child(2){object-position:83% 38%}
+  .hero .scene:nth-child(3){object-position:79% 50%}
   .portfolio,.split,.about{gap:28px}.about{grid-template-columns:.68fr 1fr}
   .desc{padding-left:0}.case h3 button{font-size:21px}
   .devices{inset:14px 14px auto}.switch button{padding-inline:10px}
@@ -210,11 +212,13 @@ dialog #vorher-nachher{margin:0}
   #menu span{height:2px;width:24px;background:white;transition:transform .2s}
   .open #menu span:first-child{transform:translateY(4px) rotate(45deg)}
   .open #menu span+span{transform:translateY(-4px) rotate(-45deg)}
-  .hero-inner{min-height:clamp(720px,100svh,980px);padding-top:clamp(236px,36svh,388px);padding-bottom:clamp(24px,4.2svh,42px)}
-  .scenes{height:48%;min-height:298px}
-  .scene{object-position:86% 50%}.scene:nth-child(2){object-position:80% 50%}.scene:nth-child(3){object-position:76% 50%}
-  .scenes:after{background:linear-gradient(180deg,#0706039c,transparent 24%,transparent 52%,#0909071c 75%,#090907 100%),linear-gradient(45deg,#090907aa,transparent 60%)}
-  .story{padding:10px 0 34px;margin-top:auto;margin-bottom:auto;width:100%}
+  .hero{--photo:clamp(235px,38.5svh,406px)}
+  .hero-inner{min-height:clamp(688px,100svh,980px);padding-top:calc(var(--head) + var(--photo) - 30px);padding-bottom:clamp(24px,4.2svh,42px)}
+  .scenes{top:var(--head);height:var(--photo)}
+  header:not(.open):not(.solid){background:#10100f}
+  .scene{object-position:88% 22%}.scene:nth-child(2){object-position:97% 12%}.scene:nth-child(3){object-position:94% 32%}
+  .scenes:after{background:linear-gradient(180deg,#10100f26,transparent 13%,transparent 68%,#0909074a 81%,#090907 98%)}
+  .story{padding:10px 0 34px;margin-top:0;margin-bottom:auto;width:100%}
   .kicker{font-size:10px;gap:10px;letter-spacing:.14em;margin-bottom:18px}
   .kicker:before{width:24px}
   h1{font-size:clamp(54px,14.4vw,85px);letter-spacing:-.069em}
@@ -251,7 +255,7 @@ dialog #vorher-nachher{margin:0}
   #comparison{padding:28px 14px}
 }
 @media(max-width:385px){
-  .hero-inner{padding-top:clamp(222px,34svh,282px);min-height:690px}
+  .hero-inner{min-height:clamp(670px,100svh,930px)}
   .lead{font-size:15px}.actions{gap:14px}.actions .primary{font-size:14px;padding-inline:16px;gap:8px}
   .actions .textlink{font-size:13px}.film{gap:7px}.scene-controls{gap:11px}
   .arrows{gap:6px}.arrows .circle{width:37px;height:37px}
@@ -261,7 +265,8 @@ dialog #vorher-nachher{margin:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::after,*::before{transition:none!important;animation:none!important}}
 
 @media(min-width:761px){
-  .hero[data-chapter="2"] .scenes:after,.hero[data-chapter="1"] .scenes:after{background:linear-gradient(180deg,#0706038c,transparent 23%,transparent 73%,#080805ed),linear-gradient(90deg,#09090890 10%,#08070575 46%,transparent 75%)}
+  .hero[data-chapter="2"] .scenes:after{background:linear-gradient(180deg,#090c09c7,transparent 20%,transparent 69%,#080805b8),linear-gradient(90deg,#0b0c09b8 12%,#0b0c09a8 42%,transparent 67%)}
+  .hero[data-chapter="1"] .scenes:after{background:linear-gradient(180deg,#090b09c7,transparent 20%,transparent 73%,#080805bb),linear-gradient(90deg,#080a08a6 15%,#080a089e 45%,transparent 69%)}
   #referenzen{scroll-margin-top:calc(-1 * var(--head) + 10px)}
   .section-top{margin-bottom:clamp(36px,3.8vw,72px)}
   .about h2{max-width:9em}

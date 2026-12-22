@@ -83,7 +83,6 @@ function selectScene(n){
   one('#num').textContent='0'+(chapter+1);
   one('.track').style.setProperty('--progress',((chapter+1)/3*100)+'%');
   showProject(chapter);
-  burst();
 }
 film.forEach((button,i)=>button.onclick=()=>selectScene(i));
 all('[data-shift]').forEach(btn=>btn.onclick=()=>selectScene(chapter+Number(btn.dataset.shift)));
@@ -103,37 +102,6 @@ one('.hero').addEventListener('touchend',e=>{
   if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.6)selectScene(chapter+(dx<0?1:-1));
   touch=null;
 },{passive:true});
-
-// A brief spark trail follows the contact point in the steelwork photo.
-let frame;
-function burst(){
-  cancelAnimationFrame(frame);
-  const cv=one('#sparks'),ctx=cv.getContext('2d');
-  if(!ctx)return;
-  const w=cv.clientWidth,h=cv.clientHeight;
-  cv.width=w;cv.height=h;
-  if(reduced.matches||chapter||!w||!h)return;
-  const scale=Math.max(w/1860,h/845);
-  const pos=getComputedStyle(scenes[0]).objectPosition.split(' ').map(v=>parseFloat(v)/100);
-  const x=(w-1860*scale)*pos[0]+1220*scale,y=(h-845*scale)*pos[1]+730*scale;
-  const paths=Array.from({length:78},()=>({start:Math.random()*2850,dx:(Math.random()>.33?-1:1)*(.18+Math.random()*.55)*scale,dy:-(.04+Math.random()*.43)*scale,life:250+Math.random()*520}));
-  const start=performance.now();
-  function draw(now){
-    ctx.clearRect(0,0,w,h);
-    for(const s of paths){
-      const t=now-start-s.start;
-      if(t<0||t>=s.life)continue;
-      ctx.strokeStyle='rgba(255,157,65,'+(1-t/s.life)+')';
-      ctx.lineWidth=1.6;
-      ctx.beginPath();ctx.moveTo(x+t*s.dx,y+t*s.dy+t*t*.00036*scale);
-      ctx.lineTo(x+(t+17)*s.dx,y+(t+17)*s.dy+(t+17)**2*.00036*scale);ctx.stroke();
-    }
-    if(now-start<3800&&!reduced.matches)frame=requestAnimationFrame(draw);
-  }
-  frame=requestAnimationFrame(draw);
-}
-if(scenes[0].complete)burst();else scenes[0].addEventListener('load',burst,{once:true});
-window.addEventListener('resize',()=>{cancelAnimationFrame(frame);one('#sparks').width=0});
 
 // Full range, including the end stops, also works via keyboard.
 const compare=one('#comparison'),range=one('.compare input');
