@@ -85,9 +85,9 @@ h2{font-size:clamp(56px,5.3vw,104px);letter-spacing:-.065em}
 .portfolio,.split,.about{display:grid;grid-template-columns:minmax(0, .86fr) minmax(0,1.14fr);gap:clamp(36px,6vw,116px);align-items:center}
 .portfolio{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(32px,5vw,110px)}
 .display{position:relative;isolation:isolate;overflow:hidden;background:#272421;border-radius:20px}
-.display:before{content:"";position:absolute;inset:-24px;z-index:-1;filter:blur(23px) saturate(.72);opacity:.84;background:var(--bg,url(/assets/werk.webp)) 84% center/cover}
-.display[data-index="1"]{--bg:url(/assets/haus.webp)}
-.display[data-index="2"]{--bg:url(/assets/sport.webp)}
+.display:before{content:"";position:absolute;inset:-24px;z-index:-1;filter:blur(23px) saturate(.72);opacity:.84;background:var(--bg,url(/assets/werk.webp?v=797f731)) 84% center/cover}
+.display[data-index="1"]{--bg:url(/assets/haus.webp?v=797f731)}
+.display[data-index="2"]{--bg:url(/assets/sport.webp?v=797f731)}
 .devices{display:flex;align-items:center;justify-content:space-between;position:absolute;inset:20px 20px auto;z-index:1}
 .devices .circle{width:44px;height:44px}
 .switch{border-radius:100px;background:#111b;backdrop-filter:blur(20px);padding:4px;color:white;display:flex}
