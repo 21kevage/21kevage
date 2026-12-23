@@ -165,7 +165,7 @@ function propose(){
     row.textContent=suggestions[i];agenda.append(row);
   }
   if(previousChoice!==keys.join()){
-    draft.value=keys.length?'Hallo Kevin,\n\nich interessiere mich für folgende Leistungen:\n\n'+labels.map(l=>'• '+l).join('\n')+'\n\nGerne würde ich das Projekt in einem kostenlosen Erstgespräch besprechen.':'Hallo Kevin,\n\nich würde gerne in einem kostenlosen Erstgespräch klären, was für meine Website sinnvoll ist.';
+    draft.value=keys.length?'Hallo,\n\nich interessiere mich für folgende Leistungen:\n\n'+labels.map(l=>'• '+l).join('\n')+'\n\nGerne würde ich das Projekt in einem kostenlosen Erstgespräch besprechen.':'Hallo,\n\nich würde gerne in einem kostenlosen Erstgespräch klären, was für meine Website sinnvoll ist.';
     previousChoice=keys.join();
   }
   one('#append-hint').textContent='Sie können den Entwurf vor dem Versand im Kontaktformular ergänzen.';

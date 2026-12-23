@@ -290,3 +290,11 @@ dialog #vorher-nachher{margin:0}
 @media(prefers-reduced-motion:no-preference){
  .services details[open] div{animation:arrive .32s ease-out}
 }
+
+.about figure{position:relative}
+.ai-credit,.film button:not(:nth-child(2))::after{position:absolute;color:#fff;background:rgb(13 14 12/.69);font-size:11px;line-height:1.35;font-weight:500;letter-spacing:.025em;padding:4px 8px;border-radius:5px;pointer-events:none}
+.hero>.ai-credit{right:18px;top:calc(var(--head) + 10px)}
+.hero[data-chapter="1"]>.ai-credit{display:none}
+.about .ai-credit{right:14px;bottom:14px}
+.film button:not(:nth-child(2))::after{content:"KI";right:3px;bottom:3px;font-size:10px;padding:1px 4px;border-radius:3px}
+@media(max-width:760px){.hero>.ai-credit{right:auto;left:12px}.film button:not(:nth-child(2))::after{font-size:9px;padding:1px 3px}}
