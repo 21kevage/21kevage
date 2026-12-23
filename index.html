@@ -19,8 +19,8 @@
   <link rel="canonical" href="https://21kevage.com/">
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/dm.woff2">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/serif.woff2">
-  <link rel="stylesheet" href="/studio.css?v=licht2">
-  <script defer src="/studio.js?v=licht2"></script>
+  <link rel="stylesheet" href="/studio.css?v=raum1">
+  <script defer src="/studio.js?v=raum1"></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H3m8-8-8 8 8 8"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M11 18h2"/></symbol><symbol id="i-desktop" viewBox="0 0 24 24"><path d="M4 4h16q2 0 2 2v10H2V6q0-2 2-2M12 16v4m-5 0h10"/></symbol><symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol><symbol id="i-move" viewBox="0 0 24 24"><path d="M9 8l-4 4 4 4m6-8 4 4-4 4"/></symbol><symbol id="i-split" viewBox="0 0 24 24"><path d="M12 2v20M9 5H3v14h6m6 0h6V5h-6"/></symbol><symbol id="i-tick" viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13zm0-10a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></symbol></svg>
@@ -44,6 +44,11 @@
       </div>
     <span class="ai-credit">KI-generiert</span>
     <div class="wrap hero-inner">
+      <div class="depth js-only" role="group" aria-label="Branchenbilder. Wischen oder die Bildauswahl verwenden.">
+        <div class="orbit"></div>
+        <button id="tilt" aria-pressed="false" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><g transform="rotate(22 12 12)"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M11 18h2"/></g><path d="M5 4Q2 7 2 11M19 20q3-3 3-7"/></svg><span>Neigung aktivieren</span></button>
+        <span id="hint" role="status"></span>
+      </div>
       <div class="story">
         <p class="kicker">Webdesign im Raum Landshut</p>
         <h1><span id="headline">Gute Arbeit.</span><br>Stark <em>gezeigt.</em></h1>
@@ -223,3 +228,4 @@
 </dialog>
 </body>
 </html>
+
